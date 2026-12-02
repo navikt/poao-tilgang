@@ -9,6 +9,13 @@ updates:
     directory: "/.github/workflows"
     schedule:
       interval: "monthly"
+    cooldown:
+      default-days: 4
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
 
   - package-ecosystem: "maven" # See documentation for possible values
     directory: "/" # Location of package manifests
@@ -16,3 +23,8 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 4
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
