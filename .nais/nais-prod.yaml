@@ -126,6 +126,8 @@ spec:
           namespace: dab
         - application: please
           namespace: dab
+        - application: toi-deling-av-cv-api
+          namespace: toi
     outbound:
       rules:
         - application: skjermede-personer-pip
