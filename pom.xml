@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.2.0</version>
+        <version>4.2.1</version>
     </parent>
 
     <modules>
@@ -42,7 +42,7 @@
         <mock-oauth-server.version>7.0.2</mock-oauth-server.version>
         <token-validaiton.version>6.0.12</token-validaiton.version>
         <mockk.version>1.14.13</mockk.version>
-        <kotest.version>6.2.7</kotest.version>
+        <kotest.version>6.3.0</kotest.version>
         <common.version>4.2026.12.14_07.06-d06941cba263</common.version>
         <okhttp.version>5.5.1</okhttp.version>
         <!-- Midlertidig override pga Tomcat-CVE-er. Fjernes når Spring Boot henter en ny versjon -->
@@ -202,7 +202,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
-                <version>3.6.1</version>
+                <version>3.7.0</version>
             </plugin>
             <plugin>
                 <groupId>org.jetbrains.kotlin</groupId>
